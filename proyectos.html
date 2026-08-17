@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos — Gaspar Albisetti</title>
+  <meta name="description" content="Proyectos de desarrollo de Gaspar Albisetti: optimización de rutas, análisis de grafos, apps web y programación en C." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/proyectos.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">gaspar<span>.dev</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__links">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header container">
+      <span class="eyebrow">Proyectos</span>
+      <h1 class="page-header__title">Código que resuelve problemas reales</h1>
+      <p class="page-header__lead">
+        Cuatro proyectos armados fuera de la cursada, cada uno atacando un problema distinto:
+        logística, viajes, movilidad urbana y gestión de datos en memoria.
+      </p>
+    </section>
+
+    <section class="container">
+      <div class="projects-grid" id="projects-grid">
+        <!-- Se completa dinámicamente desde js/proyectos.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer__meta">© 2026 Gaspar Albisetti</span>
+      <div class="footer__links">
+        <a href="mailto:gasparalbisetti@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/gasparalbisetti" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/g4spa" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script type="module" src="js/proyectos.js"></script>
+</body>
+</html>

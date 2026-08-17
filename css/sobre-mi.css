@@ -1,0 +1,128 @@
+.bio {
+  padding-block: var(--space-6) var(--space-5);
+}
+
+.bio__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: var(--space-5);
+}
+
+.bio__title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-block: var(--space-2) var(--space-3);
+}
+
+.bio__text p + p {
+  margin-top: var(--space-2);
+}
+
+.bio__text p {
+  font-size: 1.05rem;
+}
+
+.strengths {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-3);
+}
+
+/* Skills */
+.skills {
+  border-top: var(--border);
+  padding-block: var(--space-5);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.skill-group h3 {
+  font-size: 0.95rem;
+  font-family: var(--font-mono);
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-2);
+}
+
+.skill-group ul li {
+  padding-block: 0.3rem;
+  border-bottom: 1px dashed var(--color-line);
+  font-size: 0.92rem;
+  color: var(--color-ink-soft);
+}
+
+/* Timeline: educación y experiencia */
+.timeline {
+  border-top: var(--border);
+  padding-block: var(--space-5);
+}
+
+.timeline-list {
+  margin-top: var(--space-3);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-top: var(--border);
+}
+
+.timeline-item:first-child {
+  border-top: none;
+}
+
+.timeline-item__date {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--color-ink-faint);
+}
+
+.timeline-item h3 {
+  margin-bottom: 0.2rem;
+}
+
+.timeline-item__org {
+  font-size: 0.9rem;
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-1);
+  display: block;
+}
+
+.timeline-item ul {
+  margin-top: var(--space-1);
+}
+
+.timeline-item ul li {
+  font-size: 0.92rem;
+  color: var(--color-ink-soft);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.timeline-item ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--color-ink-faint);
+}
+
+@media (max-width: 860px) {
+  .bio__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+}

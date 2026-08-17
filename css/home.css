@@ -1,0 +1,146 @@
+.hero {
+  padding-block: var(--space-7) var(--space-6);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-5);
+  align-items: end;
+}
+
+.hero__title {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 500;
+  line-height: 1.08;
+  margin-block: var(--space-2);
+}
+
+.hero__title em {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.hero__lead {
+  font-size: 1.1rem;
+  max-width: 46ch;
+  margin-bottom: var(--space-3);
+}
+
+.hero__actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.hero__aside {
+  border-left: var(--border);
+  padding-left: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+}
+
+.hero__aside p + p {
+  margin-top: var(--space-2);
+}
+
+/* Stats bar */
+.stats {
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-block: var(--space-3);
+}
+
+.stat {
+  text-align: center;
+  border-left: var(--border);
+  padding-inline: var(--space-2);
+}
+
+.stat:first-child {
+  border-left: none;
+}
+
+.stat__value {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  display: block;
+}
+
+.stat__label {
+  font-size: 0.8rem;
+  color: var(--color-ink-faint);
+}
+
+/* Featured projects */
+.section__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-3);
+  gap: var(--space-2);
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+/* CTA final */
+.cta {
+  background: var(--color-ink);
+  color: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.cta h2 {
+  color: var(--color-bg);
+  margin-bottom: var(--space-2);
+}
+
+.cta p {
+  color: #c6c9cc;
+  max-width: 46ch;
+  margin-inline: auto;
+  margin-bottom: var(--space-3);
+}
+
+@media (max-width: 860px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__aside {
+    border-left: none;
+    border-top: var(--border);
+    padding-left: 0;
+    padding-top: var(--space-2);
+  }
+
+  .stats__grid,
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat:nth-child(3) {
+    border-left: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .stats__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}

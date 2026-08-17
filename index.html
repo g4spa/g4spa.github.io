@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaspar Albisetti — Trainee / Junior Developer</title>
+  <meta name="description" content="Portfolio de Gaspar Albisetti, estudiante de la Tecnicatura Universitaria en Programación (UTN) buscando su primera oportunidad como trainee/junior developer." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">gaspar<span>.dev</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__links">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero__grid">
+        <div>
+          <span class="eyebrow">Trainee / Junior Developer</span>
+          <h1 class="hero__title">De coordinar equipos bajo presión<br />a programar <em>soluciones reales</em>.</h1>
+          <p class="hero__lead">
+            Estudiante de primer año de la Tecnicatura Universitaria en Programación (UTN FRMdP),
+            con base sólida en C y en construcción activa de Python, JavaScript y desarrollo web.
+            Fuera de la cursada ya armé proyectos completos por cuenta propia — no solo ejercicios de clase.
+          </p>
+          <div class="hero__actions">
+            <a href="proyectos.html" class="btn btn-primary">Ver proyectos</a>
+            <a href="contacto.html" class="btn btn-ghost">Hablemos</a>
+          </div>
+        </div>
+        <aside class="hero__aside">
+          <p>Mar del Plata, Argentina</p>
+          <p>+5 años liderando equipos y operaciones, hoy aplicados a la disciplina de entregar software funcional.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat">
+          <span class="stat__value">4</span>
+          <span class="stat__label">proyectos propios</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">C·Py·JS</span>
+          <span class="stat__label">stack principal</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">1°</span>
+          <span class="stat__label">año TUP — UTN</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">5+</span>
+          <span class="stat__label">años liderando equipos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow">Proyectos destacados</span>
+          <h2>Lo que construí hasta ahora</h2>
+        </div>
+        <a href="proyectos.html" class="btn btn-ghost">Ver todos →</a>
+      </div>
+      <div class="featured-grid" id="featured-grid">
+        <!-- Se completa dinámicamente desde js/home.js -->
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="cta reveal">
+        <span class="eyebrow" style="color:#e3a892">¿Buscás sumar a alguien al equipo?</span>
+        <h2>Estoy listo para mi primera oportunidad como trainee.</h2>
+        <p>Aprendo rápido, entrego lo que prometo y ya tengo la disciplina de años gestionando operaciones bajo presión.</p>
+        <a href="contacto.html" class="btn btn-primary">Escribime</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer__meta">© 2026 Gaspar Albisetti</span>
+      <div class="footer__links">
+        <a href="mailto:gasparalbisetti@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/gasparalbisetti" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/g4spa" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

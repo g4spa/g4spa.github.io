@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Gaspar Albisetti</title>
+  <meta name="description" content="Contactate con Gaspar Albisetti para propuestas de trabajo como trainee o junior developer." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">gaspar<span>.dev</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__links">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact container">
+      <div class="contact__grid">
+        <div>
+          <span class="eyebrow">Contacto</span>
+          <h1 class="contact__title">Hablemos</h1>
+          <p>¿Tenés una posición de trainee o junior developer abierta? Escribime, respondo rápido.</p>
+
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:gasparalbisetti@gmail.com">
+                <span class="label">Email</span>
+                <span>gasparalbisetti@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <span>
+                <span class="label">Teléfono</span>
+                <span>223 6 97 74 01</span>
+              </span>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/gasparalbisetti" target="_blank" rel="noopener">
+                <span class="label">LinkedIn</span>
+                <span>/in/gasparalbisetti</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/g4spa" target="_blank" rel="noopener">
+                <span class="label">GitHub</span>
+                <span>/g4spa</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="contact-form">
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <p class="form__status" id="form-status" role="status"></p>
+          <p class="form__note">
+            Por ahora este formulario abre tu cliente de mail. Se puede conectar a un backend real más adelante.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer__meta">© 2026 Gaspar Albisetti</span>
+      <div class="footer__links">
+        <a href="mailto:gasparalbisetti@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/gasparalbisetti" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/g4spa" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+</body>
+</html>
